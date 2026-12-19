@@ -1,6 +1,6 @@
 MODE=ON
 TP_R=0
-BE=1
+BE=0
 CLOSE=0
-NOTE=KJ2 SELL +2.5R reached (3634), move SL to BE
-UPDATED=2026-12-18T22:42:00+09:00
+NOTE=Weekly review 2026-12-19: revert BE=0 before Monday open (no open positions)
+UPDATED=2026-12-19T10:20:00+09:00
